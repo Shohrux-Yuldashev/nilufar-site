@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Nilufar</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #fbeaff, #e0f7fa);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+}
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 350px;
+}
+h1 {
+    color: #ff4da6;
+}
+p {
+    color: #333;
+    line-height: 1.6;
+}
+button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #ff4da6;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Happy Birthday, Nilufar 🎉</h1>
+    <p>
+        Bugun sening kuning 💖  
+        Hayoting doimo quvonch, baxt va go‘zal lahzalarga to‘la bo‘lsin.  
+        Har doim kulib yurishingni tilayman 😊  
+        Sen juda ajoyib insonsan ✨
+    </p>
+    <button onclick="playMusic()">🎵 Musiqani yoqish</button>
+</div>
+
+<audio id="music" src="https://www.bensound.com/bensound-music/bensound-romantic.mp3"></audio>
+
+<script>
+function playMusic() {
+    document.getElementById("music").play();
+}
+</script>
+
+</body>
+</html>
